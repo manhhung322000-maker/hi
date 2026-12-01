@@ -71,7 +71,7 @@ window.CONFIG = {
   /* ---------- Nhà gái ---------- */
   gf: "Nguyễn Văn Thiều",
   gm: "Đỗ Thị Hoài",
-  gaddr: "Thôn 5, Xã Vũ Quý, Kiến Xương, Tp Thái Bình cũ",
+  gaddr: "Thôn 5, Vũ Quý, Kiến Xương, Thái Bình cũ",
 
   /* ---------- Nhà trai ---------- */
   bf: "Nguyễn Văn Hoan",
@@ -80,11 +80,11 @@ window.CONFIG = {
 
   /* ---------- Thời gian & địa điểm ---------- */
   date: "2026-12-20",          // định dạng: năm-tháng-ngày
-  time: "10:00",               // định dạng: giờ:phút (24h)
+  time: "07:00",               // định dạng: giờ:phút (24h)
   lunar: "Nhằm ngày 12 tháng 11 năm Bính Ngọ",
-  venue: "Tư gia nhà trai",
-  addr: "82 Đường Chiến Thắng, Thôn Bờ Chùa, An Lạc, Chí Linh, Hải Dương cũ",
-  mapurl: "https://maps.app.goo.gl/L6gcq5MRHqMvBfaL9",                  // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
+  venue: "Tư gia nhà gái",
+  addr: "Thôn 5, Vũ Quý, Kiến Xương, Thái Bình cũ",
+  mapurl: "https://maps.app.goo.gl/b7nnncCDTjKJH66c9",                  // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
 
   /* ---------- ALBUM ẢNH ----------
      Bỏ ảnh vào thư mục images/ cạnh file index.html rồi thêm đường dẫn vào đây.
@@ -115,7 +115,7 @@ window.CONFIG = {
   hintOpen: "Chạm vào nút thắt vàng để mở thiệp",
   hintFlip: "Chạm để lật thiệp",
   cardTitle: "THIỆP MỜI",
-  ceremony: "LỄ THÀNH HÔN",   // dòng chữ dưới "THIỆP MỜI" ở mặt trước thiệp
+  ceremony: "LỄ VU QUY",   // dòng chữ dưới "THIỆP MỜI" ở mặt trước thiệp
   tapHint: "Chạm để xem chi tiết",
   brideSide: "NHÀ GÁI",
   groomSide: "NHÀ TRAI",
@@ -145,7 +145,7 @@ window.CONFIG = {
   /* ---------- BẢN ĐỒ NHÚNG ----------
      Để trống = tự hiện bản đồ theo địa chỉ "addr" ở trên.
      Muốn chính xác hơn: mở Google Maps > Chia sẻ > Nhúng bản đồ > chép đoạn link trong src="..." dán vào đây. */              // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)               // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
-  mapEmbed: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3723.0110974431736!2d106.4131740740127!3d21.072218980587945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDA0JzIwLjAiTiAxMDbCsDI0JzU2LjciRQ!5e0!3m2!1svi!2s!4v1796103453304!5m2!1svi!2s",
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7479.538259118813!2d106.37316380227946!3d20.39240680709309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135fc82509f208d%3A0x9d517ce5c6d00bff!2zVsWpIFF1w70sIEjGsG5nIFnDqm4sIFZp4buHdCBOYW0!5e0!3m2!1svi!2s!4v1796117213663!5m2!1svi!2s",
   /* ---------- HỘP QUÀ MỪNG (mã chuyển khoản) ----------
      Khách chạm vào hộp quà để mở ra mã QR + số tài khoản.
      ĐANG LÀ THÔNG TIN MẪU - hãy sửa lại cho đúng. Xóa hết các mục trong gifts = ẩn hộp quà.
