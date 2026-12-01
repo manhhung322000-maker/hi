@@ -162,7 +162,12 @@ window.CONFIG = {
   giftBank: "Ngân hàng", giftAcc: "Số tài khoản", giftOwner: "Chủ tài khoản",
   giftCopy: "Sao chép", giftCopied: "Đã sao chép",
   giftDownload: "Lưu ảnh QR",
-
+  /* ---------- LỜI CẢM ƠN CUỐI THIỆP (ảnh + chữ) ----------
+     Để thankPhoto trống "" = ẩn cả khối này. */
+  thankPhoto: "camon.jpg",
+  thankTitle: "Thank you",
+  thankText: "Cảm ơn Quý Khách đã dành tình cảm cho gia đình chúng tôi!\nSự hiện diện của Quý Khách chính là món quà ý nghĩa nhất.",
+  thankFoot: "Cẩm Ly & Mạnh Hùng",
   albumTitle: "Album ảnh cưới",
   albumAll: "Xem toàn bộ album",
 
