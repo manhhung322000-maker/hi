@@ -14,9 +14,9 @@ window.CONFIG = {
   fonts: {
     names:   "Great Vibes",              // Tên cô dâu chú rể
     titles:  "Allura",              // Tiêu đề viết tay: Sổ lưu bút, Chỉ đường, Tháng...
-    labels:  "Playfair Display",    // Nhãn in hoa: THIỆP MỜI CƯỚI, NHÀ GÁI, Tư gia...
+    labels:  "Nunito",    // Nhãn in hoa: THIỆP MỜI CƯỚI, NHÀ GÁI, Tư gia...
     numbers: "Lora",                // Ngày tháng, đếm ngược, lịch (chọn font số thẳng hàng, không bị lệch dòng)
-    body:    "Cormorant Garamond"   // Lời mời, địa chỉ và nội dung thường
+    body:    "Nunito"   // Lời mời, địa chỉ và nội dung thường
   },
 
   /* ============================================================
@@ -25,11 +25,11 @@ window.CONFIG = {
      Sửa số rồi lưu file, tải lại trang (Ctrl+F5) để xem.
      ============================================================ */
   fontScale: {
-    names:   0.9,    // Tên cô dâu chú rể
+    names:   1,    // Tên cô dâu chú rể
     titles:  1,    // Tiêu đề viết tay
     labels:  1,    // Nhãn in hoa
     numbers: 1,    // Ngày tháng, đếm ngược, lịch
-    body:    1     // Lời mời, địa chỉ, nội dung thường
+    body:    0.95     // Lời mời, địa chỉ, nội dung thường
   },
 
   /* ============================================================
@@ -38,9 +38,9 @@ window.CONFIG = {
      1 đơn vị ~ 1 dòng chữ nhỏ (khoảng 17px). Có thể dùng số lẻ: 0.5, -0.3...
      ============================================================ */
   fontOffset: {
-    names:   0.5,    // Tên cô dâu chú rể (cả mặt trước và sau)
+    names:   1.5,    // Tên cô dâu chú rể (cả mặt trước và sau)
     bride:   0,    // Cộng thêm: riêng tên cô dâu ở mặt trước
-    groom:   0,    // Cộng thêm: riêng tên chú rể ở mặt trước
+    groom:   1.5,    // Cộng thêm: riêng tên chú rể ở mặt trước
     amp:     0,    // Chỉnh thêm riêng dấu & (mặc định tự nằm giữa hai tên)
     titles:  0,    // Tiêu đề viết tay
     labels:  0,    // Nhãn in hoa
@@ -76,18 +76,15 @@ window.CONFIG = {
   /* ---------- Nhà trai ---------- */
   bf: "Nguyễn Văn Hoan",
   bm: "Mạc Thị Bền",
-  baddr: "82 Đường Chiến Thắng, Thôn Bờ Chùa, An Lạc, Chí Linh, Hải Dương cũ",
+  baddr: "Thôn Bờ Chùa, An Lạc, Chí Linh, Hải Dương cũ",
 
   /* ---------- Thời gian & địa điểm ---------- */
-  date: "2026-12-19",          // định dạng: năm-tháng-ngày
-  time: "11:00",               // định dạng: giờ:phút (24h)
-  lunar: "nhằm ngày 11 tháng 11 năm Bính Ngọ",
-  venue: "Tư gia",
-  addr: "Thôn 5, Xã Vũ Quý, Kiến Xương, Tp Thái Bình cũ",
-  mapurl: "https://maps.app.goo.gl/1A8h8aBYeLgVo42Q8",                  // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
-
-  /* ---------- Ảnh cưới (hiện ở mặt sau thiệp, thay cho phần tên) ---------- */
-  photo: "anhcuoi.jpg",                   // ví dụ: "images/cuoi.jpg" (để trống nếu không dùng)
+  date: "2026-12-20",          // định dạng: năm-tháng-ngày
+  time: "10:00",               // định dạng: giờ:phút (24h)
+  lunar: "Nhằm ngày 12 tháng 11 năm Bính Ngọ",
+  venue: "Tư gia nhà trai",
+  addr: "82 Đường Chiến Thắng, Thôn Bờ Chùa, An Lạc, Chí Linh, Hải Dương cũ",
+  mapurl: "https://maps.app.goo.gl/L6gcq5MRHqMvBfaL9",                  // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
 
   /* ---------- ALBUM ẢNH ----------
      Bỏ ảnh vào thư mục images/ cạnh file index.html rồi thêm đường dẫn vào đây.
@@ -96,11 +93,15 @@ window.CONFIG = {
        "images/anh2.jpg",
      Có thể dùng cả link ảnh đầy đủ: "https://...jpg"                       */
   album: [
-    "1.jpg",
+    "4.jpg",
     "2.jpg",
     "3.jpg",
-    "4.jpg",
-  ],
+    "1.jpg",
+    "5.png",
+    "6.png",
+    "7.jpg",
+    "8.jpg",
+    "9.jpg",],
 
   /* ---------- NHẠC NỀN ----------
      Bỏ file nhạc (mp3) vào cùng thư mục với index.html rồi ghi tên file vào đây.
@@ -120,6 +121,47 @@ window.CONFIG = {
   groomSide: "NHÀ TRAI",
   atTime: "Vào lúc",
   thanks: "Sự hiện diện của bạn là niềm vinh hạnh của chúng tôi.",
+
+  /* ---- Mặt sau thiệp: chữ cố định ---- */
+  saveDate: "Save the Date",
+  inviteHead: "TRÂN TRỌNG KÍNH MỜI",
+  inviteBody: "Tới dự buổi tiệc chung vui cùng gia đình chúng tôi\nmừng lễ thành hôn",   // \n = xuống dòng
+  yearWord: "NĂM",
+  atWord: "Tại:",
+  flowerTop: "tren6.png",              // ảnh hoa trái tim ở phía trên (trống = dùng hoa có sẵn). Nên dùng ảnh PNG/WebP nền trong suốt
+  flowerBottom: "duoi3.png",           // ảnh bó hoa ở phía dưới (trống = dùng hoa có sẵn)
+  showFamAddr: true,          // true = hiện thêm địa chỉ nhà trai / nhà gái ở mặt sau
+
+  /* ---- Mặt sau thiệp: MỐC 2 - TIỆC CƯỚI ----
+     Mốc 1 (Lễ thành hôn) lấy từ date, time, lunar, venue, addr ở phần "Thời gian & địa điểm" phía trên.
+     Mốc 2 để trống phần nào thì tự lấy giống mốc 1 (riêng ngày âm lịch chỉ lấy khi cùng ngày). */
+  partyLabel: "TIỆC CƯỚI",
+  partyTime: "16:00",          // giờ tiệc, định dạng 24h  (ĐANG LÀ GIỜ MẪU - hãy sửa lại cho đúng)
+  partyDate: "2026-12-19",               // để trống = cùng ngày với lễ; khác ngày thì ghi dạng năm-tháng-ngày
+  partyLunar: "Nhằm ngày 11 tháng 11 năm Bính Ngọ",              // âm lịch của ngày tiệc (chỉ cần điền khi khác ngày lễ)
+  partyVenue: "",              // để trống = cùng địa điểm với lễ
+  partyAddr: "",               // để trống = cùng địa chỉ với lễ
+
+  /* ---------- BẢN ĐỒ NHÚNG ----------
+     Để trống = tự hiện bản đồ theo địa chỉ "addr" ở trên.
+     Muốn chính xác hơn: mở Google Maps > Chia sẻ > Nhúng bản đồ > chép đoạn link trong src="..." dán vào đây. */              // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)               // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3723.0110974431736!2d106.4131740740127!3d21.072218980587945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDA0JzIwLjAiTiAxMDbCsDI0JzU2LjciRQ!5e0!3m2!1svi!2s!4v1796103453304!5m2!1svi!2s",
+  /* ---------- HỘP QUÀ MỪNG (mã chuyển khoản) ----------
+     Khách chạm vào hộp quà để mở ra mã QR + số tài khoản.
+     ĐANG LÀ THÔNG TIN MẪU - hãy sửa lại cho đúng. Xóa hết các mục trong gifts = ẩn hộp quà.
+     label: tên hiện trên thẻ | bankName: tên ngân hàng | account: số tài khoản | owner: chủ tài khoản (viết hoa, không dấu)
+     bankCode: mã ngân hàng để tự tạo QR (VCB, TCB, MB, ACB, BIDV, VPB, TPB, CTG, STB, VIB, SHB, AGRIBANK...)
+     qr: đường dẫn ảnh QR của bạn (vd "qr-chure.png"); để trống = tự tạo QR từ bankCode + account (cần có mạng).
+     Cần thêm tài khoản thứ ba thì chép thêm một cặp { } nữa. */
+  gifts:[{ label: "Mừng cưới chú rể", bankName: "MB bank", bankCode: "MB", account: "99999322000", owner: "NGUYEN MANH HUNG", qr: "qr.png" }],
+  giftMemo: "Mung cuoi",        // nội dung chuyển khoản gợi ý trong QR (để trống nếu không cần)
+  giftTitle: "Hộp quà mừng",
+  giftHint: "Nhấn để mở",
+  giftThanks: "Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!",
+  giftQrNote: "Quét mã QR để chuyển khoản",
+  giftBank: "Ngân hàng", giftAcc: "Số tài khoản", giftOwner: "Chủ tài khoản",
+  giftCopy: "Sao chép", giftCopied: "Đã sao chép",
+  giftDownload: "Lưu ảnh QR",
 
   albumTitle: "Album ảnh cưới",
   albumAll: "Xem toàn bộ album",
