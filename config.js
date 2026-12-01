@@ -166,7 +166,7 @@ window.CONFIG = {
      Để thankPhoto trống "" = ẩn cả khối này. */
   thankPhoto: "camon.jpg",
   thankTitle: "Thank you",
-  thankText: "Cảm ơn Quý Khách đã dành tình cảm cho gia đình chúng tôi!\nSự hiện diện của Quý Khách chính là món quà ý nghĩa nhất.",
+  thankText: "Chúng mình thật sự trân quý tình cảm yêu thương mà bạn đã dành cho gia đình. Với chúng mình, sự có mặt của bạn trong ngày trọng đại là niềm vui lớn và cũng là món quà ý nghĩa nhất. Xin chân thành cảm ơn và rất mong được đón tiếp bạn trong ngày chung đôi của hai chúng mình",
   thankFoot: "Cẩm Ly & Mạnh Hùng",
   albumTitle: "Album ảnh cưới",
   albumAll: "Xem toàn bộ album",
