@@ -81,7 +81,7 @@ window.CONFIG = {
   /* ---------- Thời gian & địa điểm ---------- */
   date: "2026-12-20",          // định dạng: năm-tháng-ngày
   time: "07:00",               // định dạng: giờ:phút (24h)
-  lunar: "Nhằm ngày 12 tháng 11 năm Bính Ngọ",
+  lunar: "Ngày 12 tháng 11 năm Bính Ngọ",
   venue: "Tư gia nhà gái",
   addr: "Thôn 5, Vũ Quý, Kiến Xương, Thái Bình cũ",
   mapurl: "https://maps.app.goo.gl/b7nnncCDTjKJH66c9",                  // dán link Google Maps vào đây (để trống sẽ tự tìm theo địa chỉ)
@@ -138,7 +138,7 @@ window.CONFIG = {
   partyLabel: "TIỆC CƯỚI",
   partyTime: "16:00",          // giờ tiệc, định dạng 24h  (ĐANG LÀ GIỜ MẪU - hãy sửa lại cho đúng)
   partyDate: "2026-12-19",               // để trống = cùng ngày với lễ; khác ngày thì ghi dạng năm-tháng-ngày
-  partyLunar: "Nhằm ngày 11 tháng 11 năm Bính Ngọ",              // âm lịch của ngày tiệc (chỉ cần điền khi khác ngày lễ)
+  partyLunar: "Ngày 11 tháng 11 năm Bính Ngọ",              // âm lịch của ngày tiệc (chỉ cần điền khi khác ngày lễ)
   partyVenue: "",              // để trống = cùng địa điểm với lễ
   partyAddr: "",               // để trống = cùng địa chỉ với lễ
 
